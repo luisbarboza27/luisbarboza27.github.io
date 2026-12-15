@@ -14,6 +14,8 @@ title: "Research"
 
 For a complete list of publications, please check my [ORCID user](https://orcid.org/0000-0002-7009-5207) or [Google Scholar](https://scholar.google.com/citations?user=gzstLXwAAAAJ&hl=es).
 
+1.  Cao, V., Chou-Chen, S. W., Barboza, L. A. (2026). Functional Data Analysis of Climate and Pollution Impacts on Respiratory Hospitalizations in Costa Rica. *To appear in Environmental and Ecological Statistics*.
+
 1. Pasquier, C. A., & Barboza, L. A. (2026). Amortized Bayesian inference for spatio-temporal extremes: A copula factor model with autoregression. *Spatial Statistics*, 76(101052), 101052. <https://doi.org/10.1016/j.spasta.2026.101052>
 
 
@@ -21,12 +23,10 @@ For a complete list of publications, please check my [ORCID user](https://orcid.
 
 2.  Gómez, M. J., Barboza, L. A., Hidalgo, H. G., & Alfaro, E. J. (2024). Comparison of indicators to evaluate the performance of climate models. *International Journal of Climatology*, 44(13), 4907–4924. <https://doi.org/10.1002/joc.8619>
 
-3.  Chou-Chen, S. W., Barboza, L. A. (2024) Forecasting hospital discharges for respiratory conditions in Costa Rica using climate and pollution data. *Mathematical Biosciences and Engineering*, 21(7): 6539-6558. <https://doi.org/10.3934/mbe.2024285>
 
 ## Preprints
 
 1. Barboza, L. A., Pasquier, C., Espinoza, B., & Sanchez, F. (2026). Bayesian calibration of adaptive-behavior SIR models for multi-wave COVID-19 incidence in New York City. <http://arxiv.org/abs/2609.27283>
 
-1.  Cao, V., Chou-Chen, S. W., Barboza, L. A. (2025). Functional Data Analysis of Climate and Pollution Impacts on Respiratory Hospitalizations in Costa Rica.
 
 3.  Monge-Rojas, R., Barboza, L.A., Gómez, G., Vargas-Quesada, R. (2025). Second-Day Recall Sample Size Matters: Implications for Usual Nutrient Intake Modeling.
