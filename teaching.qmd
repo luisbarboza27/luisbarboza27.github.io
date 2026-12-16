@@ -2,8 +2,8 @@
 title: "Teaching"
 ---
 
-## II Ciclo 2026
+## I Ciclo 2027
 
-- Series de Tiempo (Escuela de Matemática) [Notas de Clase](https://luisbarboza27.github.io/SeriesTiempo2026/)
+<!-- - Series de Tiempo (Escuela de Matemática) [Notas de Clase](https://luisbarboza27.github.io/SeriesTiempo2026/) -->
 
-- Modelos Mixtos (Posgrado en Estadística) [Notas de Clase](https://luisbarboza27.github.io/ModelosMixtos2026/)
+<!-- - Modelos Mixtos (Posgrado en Estadística) [Notas de Clase](https://luisbarboza27.github.io/ModelosMixtos2026/) -->
